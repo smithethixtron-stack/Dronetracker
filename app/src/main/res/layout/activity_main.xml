@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <TextureView
+        android:id="@+id/video"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <com.example.tracker.OverlayView
+        android:id="@+id/overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <LinearLayout
+        android:layout_width="360dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:layout_margin="12dp"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:background="#CC11161D">
+
+        <EditText
+            android:id="@+id/rtspInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="RTSP URL"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#667080"
+            android:textSize="13sp"
+            android:singleLine="true"/>
+
+        <EditText
+            android:id="@+id/espInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ESP32 IP (e.g. 192.168.4.1)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#667080"
+            android:textSize="13sp"
+            android:singleLine="true"/>
+
+        <Button
+            android:id="@+id/connectBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CONNECT"
+            android:textStyle="bold"
+            android:backgroundTint="#00E5A0"
+            android:textColor="#0B0F14"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:background="#CC11161D">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Connect to start"
+                android:textColor="#9AA5B1"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/angles"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PAN 90° TILT 90°"
+                android:textColor="#FFFFFF"
+                android:fontFamily="monospace"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/lockBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TAP TO LOCK"
+            android:textStyle="bold"
+            android:backgroundTint="#1F2933"
+            android:textColor="#00E5A0"/>
+    </LinearLayout>
+</FrameLayout>
